@@ -1,0 +1,256 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &729368
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 729371}
+  - component: {fileID: 729370}
+  - component: {fileID: 729369}
+  m_Layer: 0
+  m_Name: Zero Minute Bootstrap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &729369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 729368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cf77955b5011fd4b9fb5989f39bcc67, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZeroMinute.WorldArtLibrary
+  cobblestoneMaterial: {fileID: 2100000, guid: 0bfe3a32e4f8e784fa1551f4dd950a4b, type: 2}
+  roadMaterial: {fileID: 2100000, guid: 3eb171e596bb2a342a2cf5aa0c672803, type: 2}
+  roofMaterial: {fileID: 2100000, guid: 9d1f36b6cb4d04b4f9a0ea164b0bdd50, type: 2}
+  terminalBodyMaterial: {fileID: 2100000, guid: 5e003db498fb13b40a42c52fa93ac94b, type: 2}
+  terminalScreenMaterial: {fileID: 2100000, guid: f9e1e9cfe08fb674dbbf0fe96ffe02c3, type: 2}
+  presentBarrierMaterial: {fileID: 2100000, guid: ed17d72b8bc57e941b3241d385de9c2f, type: 2}
+  echoBarrierMaterial: {fileID: 2100000, guid: 750f137b7b082d0428251deb4c4ce77b, type: 2}
+  districtGateMaterial: {fileID: 2100000, guid: 1c4de9bf077c6c947bfe76365ce92b64, type: 2}
+  towerGateMaterial: {fileID: 2100000, guid: 537b0eeab05081e4ebf8483f2893bdfc, type: 2}
+  checkpointMaterial: {fileID: 2100000, guid: 720335c21a5340642b534dcd112a4197, type: 2}
+  enemyBodyMaterial: {fileID: 2100000, guid: af0bbb9da5d8bf04ebbb9e28f9be9f5b, type: 2}
+  playerBodyMaterial: {fileID: 2100000, guid: 7e79ef85a5a65f44785b014d0f0d8876, type: 2}
+  medkitMaterial: {fileID: 2100000, guid: 9405f0f178a0b384ea353d573c7ccc15, type: 2}
+  clockMarkerMaterial: {fileID: 2100000, guid: e5ea2e3ddd8972546a7150e63e2bf135, type: 2}
+  highRiseMaterials:
+  - {fileID: 2100000, guid: 04dcccb24e0f1f84bb9833d17842f7c5, type: 2}
+  - {fileID: 2100000, guid: eedcac75690157a4bbedce9703df216e, type: 2}
+  - {fileID: 2100000, guid: 2f562fab5c6bafb448712db03a2e505f, type: 2}
+  hubMaterials:
+  - {fileID: 2100000, guid: 9256bc460b8b8cc438e9938a8b271d6e, type: 2}
+  - {fileID: 2100000, guid: f43d0057a981c7042bf5a3cec409e75f, type: 2}
+  - {fileID: 2100000, guid: d1868f5d7a9f4c64d9fb4856fc574974, type: 2}
+  marketMaterials:
+  - {fileID: 2100000, guid: 0fbeea5d40c2e1643a6bed42309f9de0, type: 2}
+  - {fileID: 2100000, guid: c790ccd2b007ab04bbb15378d4ec5ee6, type: 2}
+  - {fileID: 2100000, guid: d4d48af298ec8fe4e807db59520ea973, type: 2}
+  archiveMaterials:
+  - {fileID: 2100000, guid: f43d0057a981c7042bf5a3cec409e75f, type: 2}
+  - {fileID: 2100000, guid: 9256bc460b8b8cc438e9938a8b271d6e, type: 2}
+  - {fileID: 2100000, guid: d1868f5d7a9f4c64d9fb4856fc574974, type: 2}
+  foundryMaterials:
+  - {fileID: 2100000, guid: d4d48af298ec8fe4e807db59520ea973, type: 2}
+  - {fileID: 2100000, guid: 8f3160081281c304682f1ed9b940ee0b, type: 2}
+  - {fileID: 2100000, guid: 0fbeea5d40c2e1643a6bed42309f9de0, type: 2}
+  towerMaterials:
+  - {fileID: 2100000, guid: 9256bc460b8b8cc438e9938a8b271d6e, type: 2}
+  - {fileID: 2100000, guid: d1868f5d7a9f4c64d9fb4856fc574974, type: 2}
+  - {fileID: 2100000, guid: f43d0057a981c7042bf5a3cec409e75f, type: 2}
+  hubProps:
+  - {fileID: 5246501370224816095, guid: 7580b096a10e94f6ca3051aef94e835e, type: 3}
+  - {fileID: 8350618696802625278, guid: b56826c8ce7224917914a5f4b0920c9c, type: 3}
+  - {fileID: 3189916787507909437, guid: 5c1a84800a06440089816d7b512a1fac, type: 3}
+  - {fileID: 3639114486197752998, guid: b312ac6d4c923402c87ce9b6684455ee, type: 3}
+  marketProps:
+  - {fileID: 5137872748389846756, guid: dd856e2e0628ae5429ee5fe753c5626c, type: 3}
+  - {fileID: 6305625350647415556, guid: 219c998e514555c448d37716c6e4fc6b, type: 3}
+  - {fileID: 2057785959805853133, guid: d4cf506ab97d74d43814f33e4a27c3fe, type: 3}
+  - {fileID: 4932221162502464536, guid: 3178174d33f17479ab045df3a167e064, type: 3}
+  - {fileID: 7133782723561073547, guid: 7ffff922abf0a4e4db1f09430bf5048a, type: 3}
+  archiveProps:
+  - {fileID: 4856994953566141792, guid: ae3edb1ffd32a4b18b583a15715b94f0, type: 3}
+  - {fileID: 3797365401968105964, guid: 383331eea215141deaa7413452379478, type: 3}
+  - {fileID: 2057785959805853133, guid: d4cf506ab97d74d43814f33e4a27c3fe, type: 3}
+  - {fileID: 2248447196035767994, guid: 17a644e65c3424075b64ae978ef8b2ad, type: 3}
+  - {fileID: 7954393081757438694, guid: 008dd7b6672624debb1908fbf850fb94, type: 3}
+  foundryProps:
+  - {fileID: 7914042163319534400, guid: 74a62bd33f3594b0a8015c4c9896a9bb, type: 3}
+  - {fileID: 686589349784407083, guid: 8542e129661ee4a158e2ecdc7a105573, type: 3}
+  - {fileID: 2906261566016179922, guid: 236b502dfca9f41ebbc115e6158230e9, type: 3}
+  - {fileID: 6004101384154266398, guid: 7cc215e5593f24ee1ba1cadef422b74e, type: 3}
+  - {fileID: 4623194030953406837, guid: 0a8f66bcd8b614e539c35c96deae3bce, type: 3}
+  towerProps:
+  - {fileID: 8350618696802625278, guid: b56826c8ce7224917914a5f4b0920c9c, type: 3}
+  - {fileID: 7089394874437679376, guid: 4bd6eaca8c9174d06801be4163fc96cc, type: 3}
+  - {fileID: 3639114486197752998, guid: b312ac6d4c923402c87ce9b6684455ee, type: 3}
+  - {fileID: 1613705764791839807, guid: 210699a1a51ee44488f7250860efd951, type: 3}
+  - {fileID: 2057785959805853133, guid: d4cf506ab97d74d43814f33e4a27c3fe, type: 3}
+  shardPrefabs:
+  - {fileID: 4232917264217071711, guid: 639121180d4927e4e962719317dd5e06, type: 3}
+  - {fileID: 1126470237653282223, guid: 54bbaeb21a67e664fb285a936766772c, type: 3}
+  - {fileID: 3576555113038541998, guid: b5bf9ab58d0be9e41b4ebea06e9afeb9, type: 3}
+  - {fileID: 8516786005925837427, guid: d8e7d682c212c1741adfb76957f48a72, type: 3}
+  - {fileID: 8716862881270331998, guid: f20ada6c28f89ff468ed4daa6537bb0a, type: 3}
+--- !u!114 &729370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 729368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f46ef0219b84bf64bb490b99c6fc6c6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZeroMinute.ZeroMinuteBootstrap
+--- !u!4 &729371
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 729368}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 729371}

@@ -1,0 +1,23 @@
+КВАРТАЛ НУЛЕВОЙ МИНУТЫ — UNITY-ПРОЕКТ
+
+Версия редактора: Unity 6000.3.7f1.
+
+Как открыть:
+1. Запустите Unity Hub.
+2. Нажмите Add / Добавить проект с диска.
+3. Выберите папку, в которой лежат Assets, Packages и ProjectSettings.
+4. Откройте сцену Assets/ZeroMinute/Scenes/MainMenu.unity.
+5. Нажмите Play.
+
+Основные файлы для ручной доработки:
+— Assets/ZeroMinute/Scripts/WorldBuilder.cs — вся геометрия районов, расположение целей, лазеры и башня.
+— Assets/ZeroMinute/Scripts/ZeroMinuteGame.cs — прогресс, якоря, ядра и финальная цель.
+— Assets/ZeroMinute/Scripts/QuestMarker.cs — маяки и навигация до текущих целей.
+— Assets/ZeroMinute/Scripts/UIController.cs — HUD, Tab, подсказки и меню.
+— Assets/ZeroMinute/Editor/ZeroMinuteProjectBuilder.cs — автоматическая настройка материалов и Windows-сборка.
+
+Пересобрать Windows-версию:
+в Unity выберите меню Zero Minute → Build Complete Project
+или запустите метод ZeroMinute.Editor.ZeroMinuteProjectBuilder.BuildAll.
+
+Папка Library намеренно не входит в переносимую копию: Unity создаст её при первом открытии.
